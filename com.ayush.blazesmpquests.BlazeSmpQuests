@@ -1,0 +1,13 @@
+name: BLAZESMPQUESTS
+version: 1.0.0
+main: com.ayush.blazesmpquests.BlazeSmpQuests
+api-version: '1.21'
+depend: [Vault, Essentials]
+commands:
+  quests:
+    description: Opens the BLAZESMPQUESTS 2D GUI
+    usage: /quests [reload]
+permissions:
+  blazesmpquests.admin:
+    description: Reload BLAZESMPQUESTS config
+    default: op
