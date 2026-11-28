@@ -171,7 +171,7 @@ public class QuestManager {
         }
 
         saveData();
-        p.sendMessage(plugin.color("&6&l[BLAZESMPQUESTS] &aReward Claimed: " + q.name));
+        p.sendMessage(plugin.color("&6&l[BLAZESMPQUESTS] &aReward Claimed: " + q.name()));
         p.playSound(p.getLocation(), Sound.UI_TOAST_CHALLENGE_COMPLETE, 1f, 1f);
         return true;
     }
